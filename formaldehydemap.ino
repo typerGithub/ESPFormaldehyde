@@ -10,7 +10,7 @@ const char* ssid = "YOUR_SSID";
 const char* pass = "YOUR_PASS";
 
 const char* SERVER_URL =
-    "https://6ryjqz-5000.csb.app/api/data";
+    "https://formaldehydemap.info/api/data";
 
 const char DEVICE_NAME[] = "ESPFormaldehydeMap";
 
